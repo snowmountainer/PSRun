@@ -19,7 +19,7 @@ jobs:
 
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.head_ref || github.ref_name }}
 
@@ -30,7 +30,7 @@ jobs:
       - name: Verify executable
         shell: pwsh
         run: |
-          $exePath = Join-Path $env:GITHUB_WORKSPACE 'Build\PSRun.exe'
+          $exePath = Join-Path $env:GITHUB_WORKSPACE 'Build\\PSRun.exe'
 
           if (-not (Test-Path -LiteralPath $exePath -PathType Leaf)) {
               throw "Build output not found: $exePath"
