@@ -1,0 +1,14 @@
+# Build output
+Build/*
+!Build/.gitkeep
+
+# Visual Studio / IDE
+.vs/
+*.suo
+*.user
+
+# Debug symbols and intermediate files
+*.pdb
+*.obj
+*.ilk
+*.log
